@@ -1,5 +1,3 @@
-# Simple Settings for Android
-
 **Welcome to the simple-settings wiki!**
 
 ## Introduction
