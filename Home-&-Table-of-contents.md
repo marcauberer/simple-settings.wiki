@@ -11,14 +11,14 @@ The customization of the activity itself can be done, by passing a `SimpleSettin
 The preferences, which you define in your Kotlin / Java code just work the same way as the coherent Preference, you would declare in xml. But there are some additional preference types that were added by this library. To learn more about the individual preference types, visit the 'Preference types' wiki page.
 
 ## Table of contents
-- [Activity configuration](https://github.com/marcauberer/simple-settings/wiki/Activity-configuration)
-- [Preference types](https://github.com/marcauberer/simple-settings/wiki/Preference-types)
-   - [SimpleTextPreference](https://github.com/marcauberer/simple-settings/wiki/SimpleTextPreference)
-   - SimpleSwitchPreference
-   - SimpleInputPreference
-   - SimpleListPreference
-   - SimpleMSListPreference
-   - SimpleCheckboxPreference
-   - SimpleDropDownPreference
-   - SimpleSeekbarPreference
-   - SimpleLibsPreference
+- [Activity configuration](Activity-configuration)
+- [Preference types](Preference-types)
+   - [SimpleTextPreference](SimpleTextPreference)
+   - [SimpleSwitchPreference](SimpleSwitchPreference)
+   - [SimpleInputPreference](SimpleInputPreference)
+   - [SimpleListPreference](SimpleListPreference)
+   - [SimpleMSListPreference](SimpleMSListPreference)
+   - [SimpleCheckboxPreference](SimpleCheckboxPreference)
+   - [SimpleDropDownPreference](SimpleDropDownPreference)
+   - [SimpleSeekbarPreference](SimpleSeekbarPreference)
+   - [SimpleLibsPreference](SimpleLibsPreference)

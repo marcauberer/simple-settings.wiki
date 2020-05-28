@@ -1,0 +1,1 @@
+Equivalent of the `ListPreference` xml tag.

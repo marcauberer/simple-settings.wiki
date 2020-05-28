@@ -1,0 +1,1 @@
+Equivalent of the `MultiSelectListPreference` xml tag.

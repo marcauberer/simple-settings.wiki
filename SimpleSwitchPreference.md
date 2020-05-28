@@ -1,0 +1,1 @@
+Equivalent of the `SwitchPreference` xml tag.

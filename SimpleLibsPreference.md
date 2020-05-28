@@ -1,0 +1,1 @@
+Integration of Mike Penz`s [AboutLibraries lib](https://github.com/mikepenz/AboutLibraries).
