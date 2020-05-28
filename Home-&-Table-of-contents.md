@@ -13,7 +13,7 @@ The preferences, which you define in your Kotlin / Java code just work the same 
 ## Table of contents
 - [Activity configuration](https://github.com/marcauberer/simple-settings/wiki/Activity-configuration)
 - [Preference types](https://github.com/marcauberer/simple-settings/wiki/Preference-types)
-   - SimpleTextPreference
+   - [SimpleTextPreference](https://github.com/marcauberer/simple-settings/wiki/SimpleTextPreference)
    - SimpleSwitchPreference
    - SimpleInputPreference
    - SimpleListPreference
