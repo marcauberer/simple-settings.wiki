@@ -7,13 +7,15 @@ Please edit the `build.gradle` file at project level:
 
 ```gradle
 buildscript {
-	...
-	ext.aboutLibsVersion = '<latest-version>'
+   ...
+   ext.aboutLibsVersion = '<latest-version>'
+   ...
 }
 repositories {...}
 dependencies {
-	...
-	classpath "com.mikepenz.aboutlibraries.plugin:aboutlibraries-plugin:$aboutLibsVersion"
+   ...
+   classpath "com.mikepenz.aboutlibraries.plugin:aboutlibraries-plugin:$aboutLibsVersion"
+   ...
 }
 ...
 ```
@@ -27,13 +29,13 @@ apply plugin: 'com.mikepenz.aboutlibraries.plugin'
 android {...}
 
 dependencies {
-	...
-	implementation 'com.chillibits:simplesettings:<latest-version>'
-	implementation 'com.google.android.material:material:<latest-version>'
-	implementation 'androidx.preference:preference:<latest-version>'
-	implementation "com.mikepenz:aboutlibraries-core:$aboutLibsVersion"
-    implementation "com.mikepenz:aboutlibraries:$aboutLibsVersion@aar"
-	...
+   ...
+   implementation 'com.chillibits:simplesettings:<latest-version>'
+   implementation 'com.google.android.material:material:<latest-version>'
+   implementation 'androidx.preference:preference:<latest-version>'
+   implementation "com.mikepenz:aboutlibraries-core:$aboutLibsVersion"
+   implementation "com.mikepenz:aboutlibraries:$aboutLibsVersion@aar"
+   ...
 }
 ```
 
