@@ -9,3 +9,16 @@ In the README of this repo is described, how to start with this library from scr
 ## Customization
 The customization of the activity itself can be done, by passing a `SimpleSettingsConfig` object to the `SimpleSettings` builder. Visit the wiki page 'Activity configuration' to learn more about the individual configuration options.
 The preferences, which you define in your Kotlin / Java code just work the same way as the coherent Preference, you would declare in xml. But there are some additional preference types that were added by this library. To learn more about the individual preference types, visit the 'Preference types' wiki page.
+
+## Table of contents
+- [Activity configuration](https://github.com/marcauberer/simple-settings/wiki/Activity-configuration)
+- [Preference types](https://github.com/marcauberer/simple-settings/wiki/Preference-types)
+   - SimpleTextPreference
+   - SimpleSwitchPreference
+   - SimpleInputPreference
+   - SimpleListPreference
+   - SimpleMSListPreference
+   - SimpleCheckboxPreference
+   - SimpleDropDownPreference
+   - SimpleSeekbarPreference
+   - SimpleLibsPreference
