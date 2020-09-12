@@ -3,7 +3,7 @@ Displays an AlertDialog when the associated preference item was clicked.
 
 ## Usage example
 Yes/No dialog with icon with ButtonResultCallback
-```
+```kotlin
 TextPref {
     title = "Dialog"
     summary = "Tap to show yes/no dialog"
@@ -32,7 +32,7 @@ override fun onDialogButtonClicked(button: DialogClickListener.Button) {
 
 OK dialog without icon and callback
 
-```
+```kotlin
 TextPref {
     title = "Dialog"
     summary = "Tap to show ok dialog"
