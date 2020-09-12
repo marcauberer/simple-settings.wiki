@@ -1,4 +1,3 @@
-# ToastClickListener
 Displays a Toast when the associated preference item was clicked.
 
 ## Usage example

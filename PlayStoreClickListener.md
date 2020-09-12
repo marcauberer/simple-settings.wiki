@@ -1,4 +1,3 @@
-# PlayStoreClickListener
 Opens the PlayStore page of the app when the associated preference item was clicked.
 
 ## Usage example

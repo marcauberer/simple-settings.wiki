@@ -1,4 +1,3 @@
-# DialogClickListener
 Displays an AlertDialog when the associated preference item was clicked.
 
 ## Usage example

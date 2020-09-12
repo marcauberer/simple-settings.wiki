@@ -1,4 +1,3 @@
-# WebsiteClickListener
 Opens a website in the default browser application.
 
 ## Usage example
