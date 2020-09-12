@@ -13,7 +13,7 @@
 * [SimpleSeekbarPreference](SimpleSeekbarPreference)
 * [SimpleLibsPreference](SimpleLibsPreference)
 
-## PreferenceClickListeners
+## Click listeners
 * [DialogClickListener](DialogClickListener)
 * [LibsClickListener](LibsClickListener)
 * [PlayStoreClickListener](PlayStoreClickListener)

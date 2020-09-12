@@ -23,3 +23,9 @@ The preferences, which you define in your Kotlin / Java code just work the same 
    * [SimpleDropDownPreference](SimpleDropDownPreference)
    * [SimpleSeekbarPreference](SimpleSeekbarPreference)
    * [SimpleLibsPreference](SimpleLibsPreference)
+* Click listeners
+	* [DialogClickListener](DialogClickListener)
+	* [LibsClickListener](LibsClickListener)
+	* [PlayStoreClickListener](PlayStoreClickListener)
+	* [ToastClickListener](ToastClickListener)
+	* [WebsiteClickListener](WebsiteClickListener)
