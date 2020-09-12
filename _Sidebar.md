@@ -12,3 +12,10 @@
 * [SimpleDropDownPreference](SimpleDropDownPreference)
 * [SimpleSeekbarPreference](SimpleSeekbarPreference)
 * [SimpleLibsPreference](SimpleLibsPreference)
+
+## PreferenceClickListeners
+* [DialogClickListener](DialogClickListener)
+* [LibsClickListener](LibsClickListener)
+* [PlayStoreClickListener](PlayStoreClickListener)
+* [ToastClickListener](ToastClickListener)
+* [WebsiteClickListener](WebsiteClickListener)
