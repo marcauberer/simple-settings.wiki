@@ -13,6 +13,10 @@
 * [SimpleSeekbarPreference](SimpleSeekbarPreference)
 * [SimpleLibsPreference](SimpleLibsPreference)
 
+## Special preference types
+* [PreferenceSection](PreferenceSection)
+* [PreferencePage](PreferencePage)
+
 ## Click listeners
 * [DialogClickListener](DialogClickListener)
 * [LibsClickListener](LibsClickListener)
