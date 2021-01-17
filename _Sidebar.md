@@ -12,6 +12,7 @@
 * [SimpleDropDownPreference](SimpleDropDownPreference)
 * [SimpleSeekbarPreference](SimpleSeekbarPreference)
 * [SimpleLibsPreference](SimpleLibsPreference)
+* [SimpleColorPreference](SimpleColorPreference)
 
 ## Special preference types
 * [PreferenceSection](PreferenceSection)

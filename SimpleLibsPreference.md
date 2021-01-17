@@ -1,7 +1,7 @@
 Integration of Mike Penz`s [AboutLibraries lib](https://github.com/mikepenz/AboutLibraries).
 
 ## Requirements
-If you want to use the `SimpleLibsPreference` you have to meet a few more requirements, which are needed to parse the dependencies, you used within your project.
+If you want to use the `SimpleLibsPreference` or `LibsClickListener` you have to meet a few more requirements, which are needed to parse the dependencies, you used within your project.
 
 Please edit the `build.gradle` file at project level:
 
@@ -37,6 +37,35 @@ dependencies {
    implementation "com.mikepenz:aboutlibraries:$aboutLibsVersion@aar"
    ...
 }
+```
+
+## Usage in Kotlin
+```kotlin
+SimpleSettings(this).show {
+	Section {
+		LibsPref {
+            activityTitle = "LibsPreference"
+            edgeToEdge = true
+			...
+        }
+	}
+}
+```
+
+## Usage in XML
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+	<com.chillibits.simplesettings.preference.LibsPreference
+        app:key="libs_preference"
+        app:title="@string/libsPreferenceTitle"
+        app:summary="@string/libsPreferenceSummary"
+        app:sort="true"
+        app:activity_title="@string/app_name"/>
+</PreferenceScreen>
 ```
 
 ## Customization options
