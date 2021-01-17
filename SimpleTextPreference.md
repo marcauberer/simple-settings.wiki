@@ -26,5 +26,3 @@ In a seperate xml file:
 
 </PreferenceScreen>
 ```
-
-## Customization options
