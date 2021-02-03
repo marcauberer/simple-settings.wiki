@@ -13,6 +13,10 @@ The preferences, which you define in your Kotlin / Java code just work the same 
 
 ## Table of contents
 * [Activity configuration](activity-configuration)
+* Base elements
+	* [PreferenceSection](PreferenceSection)
+	* [PreferencePage](PreferencePage)
+	* [PreferenceHeader](PreferenceHeader)
 * Preference types
    * [SimpleTextPreference](SimpleTextPreference)
    * [SimpleSwitchPreference](SimpleSwitchPreference)
@@ -23,6 +27,7 @@ The preferences, which you define in your Kotlin / Java code just work the same 
    * [SimpleDropDownPreference](SimpleDropDownPreference)
    * [SimpleSeekbarPreference](SimpleSeekbarPreference)
    * [SimpleLibsPreference](SimpleLibsPreference)
+   * [SimpleColorPreference](SimpleColorPreference)
 * Click listeners
 	* [DialogClickListener](DialogClickListener)
 	* [LibsClickListener](LibsClickListener)

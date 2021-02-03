@@ -17,6 +17,7 @@
 ## Special preference types
 * [PreferenceSection](PreferenceSection)
 * [PreferencePage](PreferencePage)
+* [PreferenceHeader](PreferenceHeader)
 
 ## Click listeners
 * [DialogClickListener](DialogClickListener)
